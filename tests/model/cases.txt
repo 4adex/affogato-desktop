@@ -1,0 +1,24 @@
+# note | what a good answer has, separated by ";". Now is Sunday 2026-09-27, 11:00.
+mail ritika the poster sizes by tomorrow evening | tasks 1; role Club; due 2026-09-28T18:00; page Ritika Menon
+LA quiz moved to thursday 8th oct, need to study the diagonalisation part again | tasks 1; role Student; date Linear Algebra quiz 2026-10-08; page Linear Algebra quiz
+venue for syntax error is now the main hall not LHC, tell kartik | tasks 1; replaces LHC; page Syntax Error; page Kartik Mehta
+call the bank and also book a dentist appointment | tasks 2; unlinked Moving the club bank account; nodue
+mid-sems networks paper got shifted to the 18th | tasks 0; replaces 17th; keeps 13th; page Mid-sems
+got a new project at work, migrating the billing service to go. kickoff wednesday 3pm with priya | tasks 0-1; newpage billing; date billing 2026-09-30; page Priya Raman
+OCR model hit 84% after the skewed scans | tasks 0; replaces 81%; page OCR model
+asap: send meera the corrected invoice, she's waiting | tasks 1; high; due 2026-09-27T18:00; role Developer; page Meera Iyer
+read 20 pages of DDIA whenever | tasks 1; nodue; nochange; nonotes
+blood camp needs 60 juice packs and biscuits, ask around for a sponsor before wednesday | tasks 1; role Club; page Blood donation camp; dueby 2026-09-30T23:59
+Rohan can't do Wednesday this week, guitar is on friday at 7 instead | tasks 0; page Guitar lessons; date Guitar lessons 2026-10-02
+submit scholarship form, get income certificate attested first, office shuts at 4 | tasks 1-2; role Student; page Scholarship renewal
+pay arjun 4500 for the goa cottage tonight | tasks 1; role Home; page Goa trip; due 2026-09-27T21:00
+sana is leaving the bus tracker, i'll take over the map view | tasks 0-1; page Bus tracker; page Sana Qureshi
+dentist said wisdom tooth has to come out, book surgery after mid-sems | tasks 1; role Home; page Dr. Sethi
+need to finish page table assignment by friday, takes about 3 hours | tasks 1; role Student; page OS lab; dueby 2026-10-02T23:59; effort 180
+kal subah prof nair ko literature review ka draft bhejna hai | tasks 1; role Student; due 2026-09-28T09:00; page Final year project
+what if the portfolio had a page for talks | page Portfolio site
+new treasurer from october is Ishaan, kartik stays till the fest | tasks 0; newpage Ishaan; page Kartik Mehta; keeps venue
+buy milk | tasks 1; role Home; nochange; nonotes
+ask arjun if he wants to split a cab saturday 6am | tasks 1; role Home; page Arjun Pillai
+renew my bank card online before the 5th | tasks 1; role Home; dueby 2026-10-05T23:59; unlinked Moving the club bank account
+P1 bug in the bus tracker, map crashes on iOS, fix today | tasks 1; role Developer; due 2026-09-27T18:00; page Bus tracker

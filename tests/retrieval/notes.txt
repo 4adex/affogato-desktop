@@ -1,0 +1,47 @@
+# how it is found | note | pages it is about, separated by ";"
+name | OCR model hit 84% after the new augmentation | OCR model
+name | Rao moved the linear algebra quiz to Thursday | Linear Algebra quiz; Prof. Anil Rao
+name | pay arjun for the goa cottage | Goa trip; Arjun Pillai
+name | ask meera if the invoice parser can go live this week | Invoice parser; Meera Iyer
+name | mess committee meeting shifted to Tuesday | Mess committee
+name | the LA quiz is 20 marks | Linear Algebra quiz
+name | SE needs a stage and lights | Syntax Error
+name | FYP demo is on 3 November | Final year project
+name | Neha confirmed her talk for the 9th | Tech talk series; Neha Kapoor
+fact | xv6 page table lab is due Friday | OS lab
+fact | Razorpay replied, interview next Wednesday 3pm | Internship applications
+fact | Annapurna can do the tasting on Sunday | Sister's wedding
+fact | raspberry pi won't boot since the power cut | Home server
+fact | GTFS feed has been down since morning | Bus tracker
+fact | income certificate is ready to collect | Scholarship renewal
+fact | Northwind wants the July bills redone | Invoice parser; Meera Iyer
+fact | red cross needs the volunteer list by Tuesday | Blood donation camp
+fact | cheque book is with the old president now | Moving the club bank account
+task | the skewed scans made it worse | OCR model
+task | gallery on the site works again | Club website
+task | referral came through | Internship applications
+task | they want the travel form signed by the HOD | Tech talk series
+link | the treasurer is out of town till Friday | Kartik Mehta
+link | our guide wants the lit review by Monday | Final year project; Prof. Leela Nair
+link | the warden said a single is free from October | Hostel room change; Mr. D'Souza
+link | the lab data from Farah has wrong labels | OCR model; Farah Khan
+link | poster designs for the fest are ready, get them from Ritika | Syntax Error; Ritika Menon
+link | Sana says the map is slow on phones | Bus tracker; Sana Qureshi
+meaning | handwriting recognition got better on the new forms | OCR model
+meaning | found a cheaper place to stay by the sea in December | Goa trip
+meaning | toothache again, book an appointment | Dr. Sethi
+meaning | leg still sore after jogging | Fitness
+meaning | plant leaf images from the farm arrived | Final year project
+meaning | need a companies list to ask for event money | Syntax Error; Kabir Anand
+meaning | bring food and juice for the donors | Blood donation camp
+meaning | ask someone to write me a recommendation letter | Priya Raman
+meaning | the music teacher cancelled this week | Guitar lessons; Rohan Das
+meaning | my computer dies without the charger | Laptop replacement
+meaning | dad's hospital bill, is it covered? | Health insurance
+meaning | cycle brakes making noise again | Bike repairs
+meaning | the exam timetable changed, databases is now on the 14th | Mid-sems
+meaning | road test slot booked for the 6th | Driving licence
+mixed | kartik ko bolna LHC ka advance dena hai | Kartik Mehta; Syntax Error
+mixed | didi ki shaadi ke card final karne hain | Sister's wedding
+mixed | hostel ka room change kab hoga, warden se poochna | Hostel room change; Mr. D'Souza
+mixed | mid sem ke liye OS padhna hai | Mid-sems; OS lab

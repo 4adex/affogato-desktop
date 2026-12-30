@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Affogato
+GenericName=Tasks and context
+Comment=Keeps track of what you are doing, and why
+Exec=affogato
+Icon=dev.affogato.desktop
+Terminal=false
+Categories=Office;ProjectManagement;
+Keywords=todo;task;planner;notes;
+StartupWMClass=dev.affogato.desktop
+Actions=add;
+
+[Desktop Action add]
+Name=Add a task
+Exec=affogato --add

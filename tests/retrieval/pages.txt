@@ -1,0 +1,158 @@
+# kind | title | role | start | end | state   (state: blank, or archived)
+# "- " a pointer, "* " an open task, "x " a finished task. Today is Sunday 2026-09-27.
+thread | Syntax Error | Club | 2026-10-27 | 2026-10-28 |
+- Annual coding fest, needs more sponsors than last year
+- Venue: LHC, confirm with [[Kartik Mehta]]
+- [[Ritika Menon]] runs the design team for posters
+- Prize pool is 80k
+* Write the sponsor deck
+x Book LHC for both days
+thread | Mid-sems | Student | 2026-10-12 | 2026-10-18 |
+- DBMS on the 13th, OS on the 15th, Networks on the 17th
+- No makeup exams this year
+* Make a revision plan
+thread | Linear Algebra quiz | Student | 2026-10-05 | |
+- Covers eigenvalues and diagonalisation
+- Closed book, [[Prof. Anil Rao]] sets it
+* Solve last year's paper
+thread | OCR model | Developer | | |
+- Accuracy stuck at 81% on handwritten forms
+- Training data comes from [[Farah Khan]]
+* Try augmentation with skewed scans
+x Label 500 more samples
+thread | Invoice parser | Developer | | |
+- Reads supplier PDFs into the ledger
+- Client is [[Meera Iyer]] at Northwind Traders
+* Handle multi-page bills
+thread | Portfolio site | Developer | | |
+- Astro, hosted on Cloudflare Pages
+- Domain renews every March
+thread | Internship applications | Student | 2026-11-15 | |
+- Applied to Zerodha, Razorpay and Atlassian
+- Resume v4 is the current one
+* Ask for a referral at Razorpay
+x Practise two mock interviews
+thread | Final year project | Student | | |
+- Topic: predicting crop disease from leaf photos
+- Guide is [[Prof. Leela Nair]]
+- Team: [[Arjun Pillai]] and [[Sana Qureshi]]
+* Write the literature review
+thread | Hostel room change | Home | | |
+- Want a single on the second floor
+- [[Mr. D'Souza]] keeps the waiting list
+x Submit the transfer form
+thread | Goa trip | Home | 2026-12-20 | 2026-12-24 |
+- Staying near Palolem beach
+- [[Arjun Pillai]] is booking the train
+* Pay my share for the cottage
+thread | Sister's wedding | Home | 2027-02-11 | 2027-02-14 |
+- Caterer is Annapurna, tasting still to be done
+- Hall has space for 300
+* Choose the invitation card
+thread | Driving licence | Home | | |
+- Learner's permit is valid till January
+- Test centre is in Rohini
+* Practise parallel parking
+thread | Open source Saturdays | Club | | |
+- Weekly contribution meetup in lab 3
+- [[Dev Malhotra]] picks the issues
+thread | Club website | Club | | |
+- Built in Next.js, content in Notion
+- Events page is out of date
+* Fix the broken gallery
+thread | Recruitment drive | Club | 2026-08-20 | 2026-08-25 | archived
+- 140 forms, 22 selected
+- Used a two-round interview
+thread | Tech talk series | Club | 2026-10-09 | |
+- First speaker is [[Neha Kapoor]] on distributed tracing
+- Projector in seminar hall flickers
+* Send the speaker a travel form
+thread | Blood donation camp | Club | 2026-10-02 | |
+- With the Red Cross, 60 volunteers signed up
+- Refreshments still not arranged
+thread | OS lab | Student | | |
+- Assignments are due every second Friday
+- xv6 on RISC-V, submissions through Moodle
+* Finish the page table assignment
+thread | Computer networks course | Student | | |
+- Textbook is Kurose and Ross
+- Attendance must stay above 75%
+thread | Scholarship renewal | Student | 2026-10-20 | |
+- Needs an income certificate and last year's marksheet
+- Office is in the admin block, closes at 4
+* Get the certificate attested
+thread | Health insurance | Home | | |
+- Policy covers parents too, renews in November
+- Agent is [[Vikram Joshi]]
+thread | Bike repairs | Home | | |
+- Rear brake squeaks, chain replaced in June
+- Garage near the metro charges less
+thread | Tax return | Home | 2026-07-31 | | archived
+- Filed under the new regime
+- Refund came in August
+thread | Mess committee | Club | | |
+- Meets on the first Monday
+- Complaints go to [[Mr. D'Souza]]
+thread | Home server | Developer | | |
+- Raspberry Pi with Pi-hole and backups
+- Disk is nearly full
+* Rotate the backup keys
+thread | Fitness | Home | | |
+- Knee hurts after long runs, physio said to do cycling
+- Gym membership ends in December
+thread | Hackathon | Developer | 2026-09-12 | 2026-09-13 | archived
+- Came second with a bus tracker
+- Organisers owe us the certificates
+thread | Bus tracker | Developer | | |
+- Live positions come from the city's GTFS feed
+- [[Sana Qureshi]] wrote the map view
+thread | Freelance taxes | Developer | | |
+- Need a GST number once billing crosses 20 lakh
+- [[Vikram Joshi]] knows a good accountant
+thread | Guitar lessons | Home | | |
+- Wednesdays at 7 with [[Rohan Das]]
+- Working on barre chords
+thread | Laptop replacement | Home | | |
+- Battery lasts forty minutes
+- Budget is 90k, wants 32 GB of memory
+thread | Alumni mentorship | Student | | |
+- Paired with [[Neha Kapoor]], calls once a month
+- Next topic: choosing between a master's and a job
+thread | Moving the club bank account | Club | | |
+- Signatories must visit the branch together
+- [[Kartik Mehta]] has the cheque book
+* Collect ID copies
+person | Kartik Mehta | Club | | |
+- Treasurer, handles venue bookings and money
+person | Ritika Menon | Club | | |
+- Does posters and social media
+- Prefers WhatsApp
+person | Prof. Anil Rao | Student | | |
+- Teaches Linear Algebra, office hours on Tuesday
+person | Prof. Leela Nair | Student | | |
+- Strict about citations
+person | Farah Khan | Developer | | |
+- Annotates data, paid per batch
+person | Meera Iyer | Developer | | |
+- Runs finance at Northwind Traders
+- Pays invoices within 15 days
+person | Arjun Pillai | Student | | |
+- Roommate, good at statistics
+person | Sana Qureshi | Developer | | |
+- Frontend, moving to Bangalore in January
+person | Mr. D'Souza | Home | | |
+- Hostel warden, in the office from 5 to 7
+person | Dev Malhotra | Club | | |
+- Maintains two npm packages
+person | Neha Kapoor | Student | | |
+- Alumna, staff engineer in Berlin
+person | Vikram Joshi | Home | | |
+- Family friend, sells insurance
+person | Rohan Das | Home | | |
+- Charges 800 a class
+person | Priya Raman | Developer | | |
+- Manager of the summer internship, writes good references
+person | Kabir Anand | Club | | |
+- President last year, knows every sponsor contact
+person | Dr. Sethi | Home | | |
+- Dentist in Sector 14

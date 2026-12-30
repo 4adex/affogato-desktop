@@ -1,0 +1,25 @@
+# Written before the lookup was changed and never tuned against.
+name | syntax error volunteers need T-shirts | Syntax Error
+name | call Vikram about the policy | Vikram Joshi; Health insurance
+fact | Moodle rejected my upload | OS lab
+fact | Red Cross asked for a second room | Blood donation camp
+fact | Zerodha sent an online test | Internship applications
+fact | Notion page for the club has the wrong dates | Club website
+fact | barre chords are finally clean | Guitar lessons
+task | page table assignment got an extension | OS lab
+task | invitation card samples came by post | Sister's wedding
+task | backup keys are changed now | Home server
+link | roommate booked the train tickets | Arjun Pillai; Goa trip
+link | the first speaker missed her flight | Tech talk series; Neha Kapoor
+link | thesis guide is on leave till the 10th | Final year project; Prof. Leela Nair
+link | need the treasurer at the bank tomorrow | Moving the club bank account; Kartik Mehta
+meaning | photos of diseased crops are too blurry | Final year project
+meaning | parents asked if their surgery would be paid for | Health insurance
+meaning | storage ran out on the pi | Home server
+meaning | the ed-tech company wants to sponsor our event | Syntax Error
+meaning | should I study further or start working? | Alumni mentorship
+meaning | buy a new notebook computer in the sale | Laptop replacement
+meaning | parking practice tomorrow morning | Driving licence
+meaning | snacks for the people giving blood | Blood donation camp
+mixed | gaadi ka licence test kab hai | Driving licence
+mixed | papa ka insurance renew karna hai | Health insurance
